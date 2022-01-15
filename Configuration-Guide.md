@@ -1,1 +1,34 @@
 Coming soon
+
+# Livestream Software Integration
+
+This section is all about integrating the Queue Overview Page into your Livestreaming Software.
+
+## OBS
+
+For OBS, we need to create a custom Browser Dock.  
+This can be done by navigating to `View` → `Docks` → `Custom Browser Docks` (as seen in the Screenshot below)
+
+[[/images/configuration/obs/OBS-CustomBrowserDocks.png]]
+
+A new window should appear where you can enter the Dock name as well as the URL to the Queue Overview Page.  
+If you don't know how to get your Queue Overview Page URL, please see [Get your Queue Overview Page URL](). Also make sure that you use the one with Controls enabled.
+
+[[/images/configuration/obs/OBS-CustomBrowserDocks-Create.png]]
+
+After you entered the name and URL, you can hit `Apply`.
+
+Now you should be able to access that Dock under `View` → `Docks` and position and size as you'd like.
+
+
+## Streamlabs
+
+For Streamlabs, you need to visit the `Layout Editor`.
+Once there, Drag and Drop the `Website` Component into your layout and enter the Queue Overview Page URL. Now you should be good to go 🚀.
+
+If you don't know how to get your Queue Overview Page URL, please see [Get your Queue Overview Page URL](). Also make sure that you use the one with Controls enabled.
+
+
+
+
+# Get your Queue Overview Page URL
