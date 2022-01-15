@@ -1,3 +1,12 @@
+# Access the Extension Configuration Page
+To access the Twitch Extension configuration page, head to `https://dashboard.twitch.tv/u/<YOUR_TWITCH_USERNAME_HERE>/extensions/manage`.
+
+There you should see the Extension and press the Settings icon.
+
+[[/images/configuration/configure-extension.png]]
+
+A new window with the extension's configuration should appear.
+
 # Livestream Software Integration
 
 This section is all about integrating the Queue Overview Page into your Livestreaming Software.
@@ -29,8 +38,7 @@ If you don't know how to get your Queue Overview Page URL, please see [Get your 
 
 # Get your Queue Overview Page URL
 
-To get your Queue Overview Page URL, head over to the configuration of the Just Dance Request Twitch Extension. You can find it in under `https://dashboard.twitch.tv/u/<YOUR_TWITCH_USERNAME_HERE>/extensions/manage`.
-
-[[/images/configuration/configure-extension.png]]
+To get your Queue Overview Page URL, head over to the configuration of the Just Dance Request Twitch Extension.
+If you don't know how to access that, please see [How to Access the Extension Configuration Page](#Access-the-Extension-Configuration-Page).
 
 A new window with the extension's configuration should appear. In there, navigate to `Integrations` to get your Queue Overview Page URL.
