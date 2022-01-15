@@ -29,6 +29,10 @@ Once there, Drag and Drop the `Website` Component into your layout and enter the
 If you don't know how to get your Queue Overview Page URL, please see [Get your Queue Overview Page URL](#Get-your-Queue-Overview-Page-URL). Also make sure that you use the one with Controls enabled.
 
 
-
-
 # Get your Queue Overview Page URL
+
+To get your Queue Overview Page URL, head over to the configuration of the Just Dance Request Twitch Extension. You can find it in under `https://dashboard.twitch.tv/u/<YOUR_TWITCH_USERNAME_HERE>/extensions/manage`.
+
+[[/images/configuration/configure-extension.png]]
+
+A new window with the extension's configuration should appear. In there, navigate to `Integrations` to get your Queue Overview Page URL.
