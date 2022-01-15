@@ -12,7 +12,7 @@ This can be done by navigating to `View` → `Docks` → `Custom Browser Docks` 
 [[/images/configuration/obs/OBS-CustomBrowserDocks.png]]
 
 A new window should appear where you can enter the Dock name as well as the URL to the Queue Overview Page.  
-If you don't know how to get your Queue Overview Page URL, please see [Get your Queue Overview Page URL](). Also make sure that you use the one with Controls enabled.
+If you don't know how to get your Queue Overview Page URL, please see [Get your Queue Overview Page URL](#Get-your-Queue-Overview-Page-URL). Also make sure that you use the one with Controls enabled.
 
 [[/images/configuration/obs/OBS-CustomBrowserDocks-Create.png]]
 
@@ -26,7 +26,7 @@ Now you should be able to access that Dock under `View` → `Docks` and position
 For Streamlabs, you need to visit the `Layout Editor`.
 Once there, Drag and Drop the `Website` Component into your layout and enter the Queue Overview Page URL. Now you should be good to go 🚀.
 
-If you don't know how to get your Queue Overview Page URL, please see [Get your Queue Overview Page URL](). Also make sure that you use the one with Controls enabled.
+If you don't know how to get your Queue Overview Page URL, please see [Get your Queue Overview Page URL](#Get-your-Queue-Overview-Page-URL). Also make sure that you use the one with Controls enabled.
 
 
 
