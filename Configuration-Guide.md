@@ -1,5 +1,3 @@
-Coming soon
-
 # Livestream Software Integration
 
 This section is all about integrating the Queue Overview Page into your Livestreaming Software.
