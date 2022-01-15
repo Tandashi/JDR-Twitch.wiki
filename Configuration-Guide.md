@@ -7,6 +7,15 @@ There you should see the Extension and press the Settings icon.
 
 A new window with the extension's configuration should appear.
 
+
+# Adding the Extension to your Stream
+
+Once you are on the Overview Page where all your channel Extensions are listed, you just need to add the Extension either as Panel or Component.  
+The difference between the two is explained in detail in the [Twitch Documentation](https://dev.twitch.tv/docs/extensions/#extension-types).
+
+**_TL;DR:_** Panel is in your About, Component is on the right side of the Stream.
+
+
 # Livestream Software Integration
 
 This section is all about integrating the Queue Overview Page into your Livestreaming Software.
