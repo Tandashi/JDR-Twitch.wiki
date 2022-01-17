@@ -5,7 +5,7 @@
 - Small style changes that affect the Configuration Pages
 
 ## Bug fixes
-- fix: Queue Status not displayed correctly on bigger resolution screens
+- Queue Status not displayed correctly on bigger resolution screens
 
 # V2.2.0
 ## Features
