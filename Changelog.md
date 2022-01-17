@@ -1,3 +1,12 @@
+# V2.2.1
+## Feature
+- Add an "About" Page
+- Adding Links to Guides on the Configuration Page
+- Small style changes that affect the Configuration Pages
+
+## Bug fixes
+- fix: Queue Status not displayed correctly on bigger resolution screens
+
 # V2.2.0
 ## Features
 - A new `!leave` Command was added as well as the configuration page
