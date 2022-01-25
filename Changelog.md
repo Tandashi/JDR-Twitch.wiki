@@ -1,3 +1,14 @@
+# V2.3.0
+## Feature
+- Added user favourites
+- Update Songlist when configuration is changed during stream
+- Twitch CSP (Content Security Policy) Support
+
+## Bug fixes
+- Searchbar not sized properly on Queue Page
+
+---
+
 # V2.2.1
 ## Feature
 - Add an "About" Page
@@ -6,6 +17,8 @@
 
 ## Bug fixes
 - Queue Status not displayed correctly on bigger resolution screens
+
+---
 
 # V2.2.0
 ## Features
