@@ -20,6 +20,8 @@ The difference between the two is explained in detail in the [Twitch Documentati
 
 This section is all about integrating the Queue Overview Page into your Livestreaming Software.
 
+**PLEASE USE THE STREAM MANAGER QUICK ACTION ON TWITCH FOR NOW. THIS INTEGRATION WILL CURRENTLY NOT WORK!!!**
+
 ## OBS
 
 For OBS, we need to create a custom Browser Dock.  
