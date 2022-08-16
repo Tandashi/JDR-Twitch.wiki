@@ -1,8 +1,14 @@
 # Song Updates
 
 ## 16-08-2022
-\~ Ugly Beauty (怪美的) - Jolin Tsai  
+\~ Leg Song (腿之歌) - Lulu  
 (_Updated Icon_)  
+\~ Leg Song (腿之歌) - Lulu  
+(_Updated Icon_)  
+
+\~ U Can’t Touch This - MC Hammer  
+(_Updated Icon_)  
+
 \~ Ugly Beauty (怪美的) - Jolin Tsai  
 (_Updated Icon_)  
 
