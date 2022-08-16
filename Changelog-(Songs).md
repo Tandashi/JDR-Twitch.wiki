@@ -1,80 +1,227 @@
 # Song Updates
 
 ## 16-08-2022
-A pirate you shall be (x)
-acceptable in the 80s (x)
-accidentally in love (x)
-baby girl (x)
-big girl (you are beautiful) (x)
-buttons (x)
-buttons (night version) (x)
-boss witch (x)
-boombayah (x)
-boombayah (alternative version) (x)
-chacarron (x)
-chandelier (x)
-chandelier (contemporary) (x)
-cosmic girl (x)
-crazy christmas (x)
-dagomba (x)
-eye of the tiger (x)
-fernando (x)
-five little monkeys (x)
-fraggle rock (x)
-funkytown (x)
-futebol crazy (x)
-gee (x)
-Gimme gimme gimme (x)
-girl like me (x)
-girl like me (extreme) (x)
-girlfriend (x)
-girls just want to have fun (x)
-here comes the hotstepper (x)
-hey ya! (x)
-hickory dickory dock (x)
-Holiday (x)
-Honey heoney (x)
-Hot n cold (x)
-I get around (x)
-I want you back (x)
-Idealistic (x)
-Into the unknown (x)
-Its raining man (x)
-Jai ho! (x)
-Jopping (x)
-Jopping (alternative verion) (x)
-Jungle boogie (x)
-Knowing me knowing you (x)
-Lay all your love on me (x)
-Le freak (x)
-Let it go (x)
-Louie louie (x)
-Love story (x)
-Lump (x)
-Mambo no 5 (x)
-Mamma mia (x)
-mashed potato time (x)
-Monster mash (x)
-Mood (x)
-Mood (alternative version) (x)
-Move your feet (x)
-My new swag (x)
-Nine in the afternoon (x)
-proud mary (x)
-pump up the volume (x)
-qia la yong yuan ok (x)
-Rasputin (x)
-SOS (x)
-Should I stay or should i go (x)
-So glamourous (x)
-soul bossa nova (x)
-step by step (x)
-stop drop roll (x)
-sway (x)
-take me out (x)
-thats not my name (x)
-the lion sleeps tonight (x)
-tik tok (x)
+\~ A pirate you shall be       
+(_Updated Icon_)  
+
+\~ acceptable in the 80s     
+(_Updated Icon_)  
+
+\~ accidentally in love     
+(_Updated Icon_)  
+
+\~ baby girl     
+(_Updated Icon_)  
+
+\~ big girl (you are beautiful)     
+(_Updated Icon_)  
+
+\~ buttons     
+(_Updated Icon_)  
+
+\~ buttons (night version)     
+(_Updated Icon_)  
+
+\~ boss witch     
+(_Updated Icon_)  
+
+\~ boombayah     
+(_Updated Icon_)  
+
+\~ boombayah (alternative version)     
+(_Updated Icon_)  
+
+\~ chacarron     
+(_Updated Icon_)  
+
+\~ chandelier     
+(_Updated Icon_)  
+
+\~ chandelier (contemporary)     
+(_Updated Icon_)  
+
+\~ cosmic girl     
+(_Updated Icon_)  
+
+\~ crazy christmas     
+(_Updated Icon_)  
+
+\~ dagomba     
+(_Updated Icon_)  
+
+\~ eye of the tiger     
+(_Updated Icon_)  
+
+\~ fernando     
+(_Updated Icon_)  
+
+\~ five little monkeys     
+(_Updated Icon_)  
+
+\~ fraggle rock     
+(_Updated Icon_)  
+
+\~ funkytown     
+(_Updated Icon_)  
+
+\~ futebol crazy     
+(_Updated Icon_)  
+
+\~ gee     
+(_Updated Icon_)  
+
+\~ Gimme gimme gimme     
+(_Updated Icon_)  
+
+\~ girl like me     
+(_Updated Icon_)  
+
+\~ girl like me (extreme)     
+(_Updated Icon_)  
+
+\~ girlfriend     
+(_Updated Icon_)  
+
+\~ girls just want to have fun     
+(_Updated Icon_)  
+
+\~ here comes the hotstepper     
+(_Updated Icon_)  
+
+\~ hey ya!     
+(_Updated Icon_)  
+
+\~ hickory dickory dock     
+(_Updated Icon_)  
+
+\~ Holiday     
+(_Updated Icon_)  
+
+\~ Honey heoney     
+(_Updated Icon_)  
+
+\~ Hot n cold     
+(_Updated Icon_)  
+
+\~ I get around     
+(_Updated Icon_)  
+
+\~ I want you back     
+(_Updated Icon_)  
+
+\~ Idealistic     
+(_Updated Icon_)  
+
+\~ Into the unknown     
+(_Updated Icon_)  
+
+\~ Its raining man     
+(_Updated Icon_)  
+
+\~ Jai ho!     
+(_Updated Icon_)  
+
+\~ Jopping     
+(_Updated Icon_)  
+
+\~ Jopping (alternative verion)     
+(_Updated Icon_)  
+
+\~ Jungle boogie     
+(_Updated Icon_)  
+
+\~ Knowing me knowing you     
+(_Updated Icon_)  
+
+\~ Lay all your love on me     
+(_Updated Icon_)  
+
+\~ Le freak     
+(_Updated Icon_)  
+
+\~ Let it go     
+(_Updated Icon_)  
+
+\~ Louie louie     
+(_Updated Icon_)  
+
+\~ Love story     
+(_Updated Icon_)  
+
+\~ Lump     
+(_Updated Icon_)  
+
+\~ Mambo no 5     
+(_Updated Icon_)  
+
+\~ Mamma mia     
+(_Updated Icon_)  
+
+\~ mashed potato time     
+(_Updated Icon_)  
+
+\~ Monster mash     
+(_Updated Icon_)  
+
+\~ Mood     
+(_Updated Icon_)  
+
+\~ Mood (alternative version)     
+(_Updated Icon_)  
+
+\~ Move your feet     
+(_Updated Icon_)  
+
+\~ My new swag     
+(_Updated Icon_)  
+
+\~ Nine in the afternoon     
+(_Updated Icon_)  
+
+\~ proud mary     
+(_Updated Icon_)  
+
+\~ pump up the volume     
+(_Updated Icon_)  
+
+\~ qia la yong yuan ok     
+(_Updated Icon_)  
+
+\~ Rasputin     
+(_Updated Icon_)  
+
+\~ SOS     
+(_Updated Icon_)  
+
+\~ Should I stay or should i go     
+(_Updated Icon_)  
+
+\~ So glamourous     
+(_Updated Icon_)  
+
+\~ soul bossa nova     
+(_Updated Icon_)  
+
+\~ step by step     
+(_Updated Icon_)  
+
+\~ stop drop roll     
+(_Updated Icon_)  
+
+\~ sway     
+(_Updated Icon_)  
+
+\~ take me out     
+(_Updated Icon_)  
+
+\~ thats not my name     
+(_Updated Icon_)  
+
+\~ the lion sleeps tonight     
+(_Updated Icon_)  
+
+\~ TiK ToK - Kesha  
+(_Updated Icon_)  
 
 \~ Leg Song (腿之歌) - Lulu  
 (_Updated Icon_)  
