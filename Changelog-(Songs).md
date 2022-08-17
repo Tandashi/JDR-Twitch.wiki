@@ -17,12 +17,36 @@
 \~ Junto a Ti - Martina Stoessel and Lodovica Comello  
 (_Effort: `None` → `Moderate`_)  
 
+\~ I've Been Working on The Railroad - Traditional (The Just Dance Kids)  
+(_Coaches: `None` → `3`_)  
+
+\~ Magic Halloween - John Rowcroft (Halloween Thrills)  
+(_Difficulty: `None` → `Medium`_)  
+
+\~ New Reality - Gigi Rowe  
+(_Difficulty: `None` → `Hard`_)  
+
+\~ Soy Yo (Snake Version) - Bomba Estéreo  
+(_Coaches: `None` → `2`_)  
+
+\~ Soy Yo (Snake Version) - Bomba Estéreo  
+(_Coaches: `None` → `2`_)  
+
+
 \- Hey Mama - David Guatta ft. Nicki Minaj, Bebe Rexha & Afrojack  
 (_Removed duplicate since it was twice in the database_)  
 
 \- Same Old Love - Selena Gomez  
 (_Removed `Just Dance Unlimited Version` since it only exists in the gamefiles_)  
 
+\~ New Reality - Gigi Rowe  
+(_Removed `Just Dance 2019 Version` duplicate since it was twice in the database_)  
+
+\~ New Reality - Gigi Rowe  
+(_Removed `Just Dance Unlimited Version` duplicate since it was twice in the database_)  
+
+\~ Nice For What - Drake  
+(_Removed `Just Dance 2019 Version` since it was patched out due to licinsing reasons_)  
 
 ---
 
