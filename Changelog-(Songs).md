@@ -127,6 +127,8 @@
 \~ Stadium Flow (Fanmade Version) - Imposs  
 (_Removed `Just Dance Unlimited Version` since it only playable in `Just Dance 2016 Version`_)  
 
+\~ As Good as New - ABBA  
+(_Removed `Just Dance Unlimited Version` since it only exists in the gamefiles_)  
 
 ---
 
