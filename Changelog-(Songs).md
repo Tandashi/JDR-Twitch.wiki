@@ -43,6 +43,19 @@
 \~ Waka Waka (This Time for Africa) (Kids Mode) - Shakira  
 (_Difficulty: `None` → `Medium`_)  
 
+\~ Let's Go To The Mall - Cobie Smulders (as Robin Sparkles)  
+(_Difficulty: `None` → `Hard`_)  
+(_Moved from `Just Dance Unlimited Version` → `Just Dance 3 Version`_)  
+
+\~ Wild - Jessie J ft. Big Sean  
+(_Difficulty: `None` → `Medium`_)  
+
+\~ Lay All Your Love On Me - ABBA  
+(_Effort: `None` → `Low`, Difficulty: None → `Easy`_)  
+
+\~ Pound The Alarm (Extreme Version) - Nicki Minaj  
+(_Effort: `None` → `Intense`, Difficulty: `Hard` → `Extreme`_)  
+
 ### Remove Songs
 
 \- Hey Mama - David Guatta ft. Nicki Minaj, Bebe Rexha & Afrojack  
@@ -61,10 +74,14 @@
 (_Removed `Just Dance Unlimited Version` duplicate since it was twice in the database_)  
 
 \~ Nice For What - Drake  
-(_Removed `Just Dance 2019 Version` since it was patched out due to licinsing reasons_)  
+(_Removed `Just Dance 2019 Version` since it was patched out due to licensing reasons_)  
 
 \~ Baby Zouk - Dr. Creole  
 (_Removed `Just Dance Unlimited Version` since it was removed due to unknown reasons_)  
+
+\~ Hot Potato - The Wiggles  
+(_Removed `Just Dance Unlimited Version` since it only exists in the gamefiles_)  
+
 
 ---
 
