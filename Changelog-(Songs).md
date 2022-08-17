@@ -2,6 +2,8 @@
 
 ## 17-08-2022
 
+### Updated Songs
+
 \~ All About That Bass (Flower & Bee Version) - Meghan Trainor  
 (_Coaches: `None` → `2`_)  
 
@@ -41,6 +43,7 @@
 \~ Waka Waka (This Time for Africa) (Kids Mode) - Shakira  
 (_Difficulty: `None` → `Medium`_)  
 
+### Remove Songs
 
 \- Hey Mama - David Guatta ft. Nicki Minaj, Bebe Rexha & Afrojack  
 (_Removed `Just Dance 2017 Version` since it no longer exists_)  
@@ -66,6 +69,9 @@
 ---
 
 ## 16-08-2022
+
+### Updated Songs
+
 \~ A pirate you shall be       
 (_Updated Icon_)  
 
@@ -312,6 +318,8 @@
 \~ You Can’t Hurry Love - The Supremes  
 (_Updated Icon_)  
 
+### Removed Songs
+
 \- Lollipop - Ronald & Ruby  
 (_Reason: Only in gamefiles not playable_)  
 
@@ -324,6 +332,9 @@
 ---
 
 ## 15-08-2022
+
+### Added Songs
+
 \+ You've Got a Friend In Me - Randy Newman  
 (_Version: Just Dance Unlimited_)  
 
