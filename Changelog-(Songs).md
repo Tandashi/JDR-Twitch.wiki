@@ -59,6 +59,15 @@
 \~ Troublemaker - Olly Murs ft. Flo Rida  
 (_Difficulty: `None` → `Hard`_)  
 
+\~ Gimme! Gimme! Gimme! (A Man After Midnight) (You Can Dance Version) - ABBA  
+(_Difficulty: `None` → `Easy`_)  
+
+\~ Y.M.C.A. - Village People  
+(_Difficulty: `None` → `Easy`_)  
+
+\~ Jailhouse Rock (Line Dance Version) - Elvis Presley  
+(_Difficulty: `None` → `Medium`_)  
+
 ### Remove Songs
 
 \- Hey Mama - David Guatta ft. Nicki Minaj, Bebe Rexha & Afrojack  
@@ -83,6 +92,12 @@
 (_Removed `Just Dance Unlimited Version` since it was removed due to unknown reasons_)  
 
 \~ Hot Potato - The Wiggles  
+(_Removed `Just Dance Unlimited Version` since it only exists in the gamefiles_)  
+
+\~ The Monkey Dance - The Wiggles  
+(_Removed `Just Dance Unlimited Version` since it only exists in the gamefiles_)  
+
+\~ Should I Stay or Should I Go - The Clash  
 (_Removed `Just Dance Unlimited Version` since it only exists in the gamefiles_)  
 
 
