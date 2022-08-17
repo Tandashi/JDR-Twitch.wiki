@@ -5,7 +5,7 @@
 ### Updated Songs
 
 \~ All About That Bass (Flower & Bee Version) - Meghan Trainor  
-(_Coaches: `None` → `2`_)  
+(_Coaches: `None` → `Duet`_)  
 
 \~ You Never Can Tell - Chuck Berry  
 (_Effort: `None` → `Low`, Difficulty: `None` → `Easy`_)  
@@ -20,7 +20,7 @@
 (_Effort: `None` → `Moderate`_)  
 
 \~ I've Been Working on The Railroad - Traditional (The Just Dance Kids)  
-(_Coaches: `None` → `3`_)  
+(_Coaches: `None` → `Trio`_)  
 
 \~ Magic Halloween - John Rowcroft (Halloween Thrills)  
 (_Difficulty: `None` → `Medium`_)  
@@ -29,10 +29,10 @@
 (_Difficulty: `None` → `Hard`_)  
 
 \~ Soy Yo (Snake Version) - Bomba Estéreo  
-(_Coaches: `None` → `2`_)  
+(_Coaches: `None` → `Duet`_)  
 
 \~ Con Altura - ROSALÍA & J Balvin ft. El Guincho  
-(_Coaches: `None` → `1`_)  
+(_Coaches: `None` → `Solo`_)  
 
 \~ SOS - ABBA  
 (_Difficulty: `None` → `Medium`_)  
