@@ -43,7 +43,10 @@
 
 
 \- Hey Mama - David Guatta ft. Nicki Minaj, Bebe Rexha & Afrojack  
-(_Removed duplicate since it was twice in the database_)  
+(_Removed `Just Dance 2017 Version` since it no longer exists_)  
+
+\- Hey Mama - David Guatta ft. Nicki Minaj, Bebe Rexha & Afrojack  
+(_Removed `Just Dance Unlimited Version` duplicate since it was twice in the database_)  
 
 \- Same Old Love - Selena Gomez  
 (_Removed `Just Dance Unlimited Version` since it only exists in the gamefiles_)  
