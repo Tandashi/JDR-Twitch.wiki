@@ -92,6 +92,23 @@
 \~ Just Dance - Lady Gaga ft. Colby O'Donisn  
 (_Difficulty: `None` → `Easy`_)  
 
+\~ Waterloo - ABBA  
+(_Difficulty: `None` → `Easy`_)  
+
+\~ You Never Can Tell - Chuck Berry  
+(_Effort: `None` → `Low`, Difficulty: `None` → `Easy`_)  
+
+\~ You're The One That I Want - John Travolta and Olivia Newton-John  
+(_Effort: `None` → `Low`, Coaches: `None` → `Duet`_)  
+
+\~ Dark Horse - Katy Perry  
+(_Difficulty: `None` → `Medium`_)  
+
+\~ Why Oh Why - Stephane Huguenin, Yves Sanna & Christian Padovan  
+(_Updated Icon_)  
+(_Difficulty: `None` → `Easy`_)  
+(_Moved from `Just Dance Unlimited Version` → `Just Dance 3 Version`_) 
+
 ### Remove Songs
 
 \- Hey Mama - David Guatta ft. Nicki Minaj, Bebe Rexha & Afrojack  
@@ -131,6 +148,9 @@
 (_Removed `Just Dance Unlimited Version` since it only playable in `Just Dance 2016 Version`_)  
 
 \~ As Good as New - ABBA  
+(_Removed `Just Dance Unlimited Version` since it only exists in the gamefiles_)  
+
+\~ Gonna Make You Sweat (Everybody Dance Now) - C+C Music Factory  
 (_Removed `Just Dance Unlimited Version` since it only exists in the gamefiles_)  
 
 ---
