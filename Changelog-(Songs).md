@@ -68,6 +68,10 @@
 \~ Jailhouse Rock (Line Dance Version) - Elvis Presley  
 (_Difficulty: `None` → `Medium`_)  
 
+\~ Just Dance (On-Stage Mode) - Lady Gaga ft. Colby O'Donis  
+(_Difficulty: `None` → `Easy`_)  
+
+
 ### Remove Songs
 
 \- Hey Mama - David Guatta ft. Nicki Minaj, Bebe Rexha & Afrojack  
@@ -99,6 +103,12 @@
 
 \~ Should I Stay or Should I Go - The Clash  
 (_Removed `Just Dance Unlimited Version` since it only exists in the gamefiles_)  
+
+\~ Spice Up Your Life - Spice Girls  
+(_Removed `Just Dance Unlimited Version` since it only exists in the gamefiles_)  
+
+\~ Stadium Flow (Fanmade Version) - Imposs  
+(_Removed `Just Dance Unlimited Version` since it only playable in `Just Dance 2016 Version`_)  
 
 
 ---
