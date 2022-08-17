@@ -11,7 +11,7 @@
 (_Effort: `None` → `Low`, Difficulty: `None` → `Easy`_)  
 
 \~ You’re The One That I Want - John Travolta and Olivia Newton-John  
-(_Effort: `None` → `Low`, Difficulty: None → `Easy`_)  
+(_Effort: `None` → `Low`, Difficulty: `None` → `Easy`_)  
 
 \~ Hey Mama - David Guatta ft. Nicki Minaj, Bebe Rexha & Afrojack  
 (_Effort: `Low` → `Moderate`, Difficulty: `None` → `Hard`_)  
@@ -51,10 +51,13 @@
 (_Difficulty: `None` → `Medium`_)  
 
 \~ Lay All Your Love On Me - ABBA  
-(_Effort: `None` → `Low`, Difficulty: None → `Easy`_)  
+(_Effort: `None` → `Low`, Difficulty: `None` → `Easy`_)  
 
 \~ Pound The Alarm (Extreme Version) - Nicki Minaj  
 (_Effort: `None` → `Intense`, Difficulty: `Hard` → `Extreme`_)  
+
+\~ Troublemaker - Olly Murs ft. Flo Rida  
+(_Difficulty: `None` → `Hard`_)  
 
 ### Remove Songs
 
