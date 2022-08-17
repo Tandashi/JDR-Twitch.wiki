@@ -71,6 +71,23 @@
 \~ Just Dance (On-Stage Mode) - Lady Gaga ft. Colby O'Donis  
 (_Difficulty: `None` → `Easy`_)  
 
+\~ Voulez-Vous - ABBA  
+(_Difficulty: `None` → `Medium`_)  
+
+\~ Giddy on Up (Giddy on Out) - Laura Bell Bundy  
+(_Difficulty: `None` → `Medium`_)  
+
+\~ Gimme! Gimme! Gimme! (A Man After Midnight) - ABBA  
+(_Difficulty: `None` → `Easy`_)  
+
+\~ Money, Money, Money - ABBA  
+(_Effort: `None` → `Moderate`_)  
+
+\~ Cheerleader (Felix Jaehn Remix) - OMI  
+(_Coaches: `None` → `Quartet`_)  
+
+\~ Fine China - Chris Brown  
+(_Difficulty: `None` → `Medium`_)  
 
 ### Remove Songs
 
