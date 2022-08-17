@@ -29,8 +29,17 @@
 \~ Soy Yo (Snake Version) - Bomba Estéreo  
 (_Coaches: `None` → `2`_)  
 
-\~ Soy Yo (Snake Version) - Bomba Estéreo  
-(_Coaches: `None` → `2`_)  
+\~ Con Altura - ROSALÍA & J Balvin ft. El Guincho  
+(_Coaches: `None` → `1`_)  
+
+\~ SOS - ABBA  
+(_Difficulty: `None` → `Medium`_)  
+
+\~ Mamma Mia - ABBA  
+(_Difficulty: `None` → `Medium`_)  
+
+\~ Waka Waka (This Time for Africa) (Kids Mode) - Shakira  
+(_Difficulty: `None` → `Medium`_)  
 
 
 \- Hey Mama - David Guatta ft. Nicki Minaj, Bebe Rexha & Afrojack  
@@ -47,6 +56,9 @@
 
 \~ Nice For What - Drake  
 (_Removed `Just Dance 2019 Version` since it was patched out due to licinsing reasons_)  
+
+\~ Baby Zouk - Dr. Creole  
+(_Removed `Just Dance Unlimited Version` since it was removed due to unknown reasons_)  
 
 ---
 
