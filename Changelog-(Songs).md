@@ -109,6 +109,38 @@
 (_Difficulty: `None` → `Easy`_)  
 (_Moved from `Just Dance Unlimited Version` → `Just Dance 3 Version`_) 
 
+\~ Pixie Land - Assaf Rinde (The Sunlight Shakers)  
+(_Difficulty: `None` → `Medium`_)  
+
+\~ It's You - Duck Sauce  
+(_Difficulty: `None` → `Easy`_)  
+
+\~ Can't Take My Eyes Off You (Wrestler Version) - Boys Town Gang  
+(_Difficulty: `None` → `Hard`_)  
+
+\~ Take a Chance on Me - ABBA  
+(_Difficulty: `None` → `Medium`_)  
+
+\~ I'm So Excite - The Pointer Sisters  
+(_Updated Icon_)  
+(_Difficulty: `None` → `Easy`_)  
+(_Moved from `Just Dance Unlimited Version` → `Just Dance 3 Version`_) 
+
+\~ Knowing Me, Knowing You - ABBA  
+(_Effort: `None` → `Low`, Difficulty: `None` → `Medium`_)  
+
+\~ I Will Survive - Gloria Gaynor  
+(_Difficulty: `None` → `Easy`_)  
+
+\~ The Greatest - Sia  
+(_Coaches: `None` → `Solo`_)  
+
+\~ Prince Ali - Robin Williams  
+(_Difficulty: `None` → `Easy`_)  
+
+\~ The Winner Takes It All - ABBA  
+(_Difficulty: `None` → `Hard`_)  
+
 ### Remove Songs
 
 \- Hey Mama - David Guatta ft. Nicki Minaj, Bebe Rexha & Afrojack  
@@ -145,12 +177,21 @@
 (_Removed `Just Dance Unlimited Version` since it only exists in the gamefiles_)  
 
 \~ Stadium Flow (Fanmade Version) - Imposs  
-(_Removed `Just Dance Unlimited Version` since it only playable in `Just Dance 2016 Version`_)  
+(_Removed `Just Dance Unlimited Version` since its only playable in `Just Dance 2016 Version`_)  
 
 \~ As Good as New - ABBA  
 (_Removed `Just Dance Unlimited Version` since it only exists in the gamefiles_)  
 
 \~ Gonna Make You Sweat (Everybody Dance Now) - C+C Music Factory  
+(_Removed `Just Dance Unlimited Version` since it only exists in the gamefiles_)  
+
+\~ Just Mario - Koji Kondo  
+(_Removed `Just Dance Unlimited Version` since its only playable in `Just Dance Unlimited Version (China)`_)  
+
+\~ Tamta Dziewczyna - Sylwia Grzeszczak  
+(_Removed `Just Dance Unlimited Version` since it only exists in the gamefiles_)  
+
+\~ The Hamster Dance Song - Hampton the Hamster  
 (_Removed `Just Dance Unlimited Version` since it only exists in the gamefiles_)  
 
 ---
