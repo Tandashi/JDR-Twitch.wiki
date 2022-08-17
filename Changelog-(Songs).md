@@ -89,6 +89,9 @@
 \~ Fine China - Chris Brown  
 (_Difficulty: `None` → `Medium`_)  
 
+\~ Just Dance - Lady Gaga ft. Colby O'Donisn  
+(_Difficulty: `None` → `Easy`_)  
+
 ### Remove Songs
 
 \- Hey Mama - David Guatta ft. Nicki Minaj, Bebe Rexha & Afrojack  
