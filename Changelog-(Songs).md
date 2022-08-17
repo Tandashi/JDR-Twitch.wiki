@@ -1,5 +1,31 @@
 # Song Updates
 
+## 17-08-2022
+
+\~ All About That Bass (Flower & Bee Version) - Meghan Trainor  
+(_Coaches: `None` → `2`_)  
+
+\~ You Never Can Tell - Chuck Berry  
+(_Effort: `None` → `Low`, Difficulty: `None` → `Easy`_)  
+
+\~ You’re The One That I Want - John Travolta and Olivia Newton-John  
+(_Effort: `None` → `Low`, Difficulty: None → `Easy`_)  
+
+\~ Hey Mama - David Guatta ft. Nicki Minaj, Bebe Rexha & Afrojack  
+(_Effort: `Low` → `Moderate`, Difficulty: `None` → `Hard`_)  
+
+\~ Junto a Ti - Martina Stoessel and Lodovica Comello  
+(_Effort: `None` → `Moderate`_)  
+
+\- Hey Mama - David Guatta ft. Nicki Minaj, Bebe Rexha & Afrojack  
+(_Removed duplicate since it was twice in the database_)  
+
+\- Same Old Love - Selena Gomez  
+(_Removed `Just Dance Unlimited Version` since it only exists in the gamefiles_)  
+
+
+---
+
 ## 16-08-2022
 \~ A pirate you shall be       
 (_Updated Icon_)  
