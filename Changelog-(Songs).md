@@ -1,5 +1,52 @@
 # Song Updates
 
+## 20-8-2022
+
+### Updated Songs
+
+\~ Human - Sevdaliza  
+(_Updated Icon_)  
+
+\~ Black Mamba - Aespa  
+(_Updated Icon_)  
+
+\~ Black Mamba (Alternate Version) - Aespa  
+(_Updated Icon_)  
+
+\~ China - Anuel AA, Daddy Yankee, Karol G, Ozuna, & J Balvin  
+(_Updated Icon_)  
+
+\~ Cotton Eye Joe - Rednex  
+(_Updated Icon_)  
+
+\~ Don't Go Yet - Camila Cabello  
+(_Updated Icon_)  
+
+\~ Flash Pose - Pabllo Vittar ft. Charli XCX  
+(_Updated Icon_)  
+
+\~ Freed From Desire - Gala  
+(_Updated Icon_)  
+
+\~ Funk - Meghan Trainor  
+(_Updated Icon_)  
+
+\~ Good 4 U - Olivia Rodrigo  
+(_Updated Icon_)  
+
+\~ Hips Don't Lie - Shakira ft. Wyclef Jean  
+(_Updated Icon_)  
+
+\~ Hips Don't Lie (Sumo Version) - Shakira ft. Wyclef Jean  
+(_Updated Icon_)  
+
+\~ Hot Stuff - Donna Summer  
+(_Updated Icon_)  
+
+\~ Hot Stuff - Donna Summer  
+(_Updated Icon_)  
+---
+
 ## 17-08-2022
 
 ### Updated Songs
