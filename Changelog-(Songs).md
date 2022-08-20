@@ -163,6 +163,11 @@
 \~ We Go Well Together - Goldheart  
 (_Updated Icon_)  
 
+\~ Sua Cara - Major Lazer ft. Anitta & Pabllo Vittar  
+(_Updated Icon_)  
+
+\~ Sua Cara (Limo Version) - Major Lazer ft. Anitta & Pabllo Vittar  
+(_Updated Icon_)  
 
 ### Added Songs
 
