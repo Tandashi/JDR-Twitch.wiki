@@ -169,6 +169,9 @@
 \~ Sua Cara (Limo Version) - Major Lazer ft. Anitta & Pabllo Vittar  
 (_Updated Icon_)  
 
+\~ All the Stars - Kendrick Lamar & SZA  
+(_Updated Icon_)  
+
 ### Added Songs
 
 \+ Levitating (Extreme Version) - Dua Lipa  
