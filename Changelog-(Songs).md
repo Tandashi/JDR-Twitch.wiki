@@ -43,8 +43,138 @@
 \~ Hot Stuff - Donna Summer  
 (_Updated Icon_)  
 
-\~ Hot Stuff - Donna Summer  
+\~ Hungarian Dance No. 5 - Johannes Brahms  
 (_Updated Icon_)  
+
+\~ I Like To Move It - Reel 2 Real ft. The Mad Stuntman  
+(_Updated Icon_)  
+
+\~ If You’re Happy and You Know It - Traditional (The Just Dance Kids)  
+(_Updated Icon_)  
+
+\~ I’m Outta Love - Anastacia  
+(_Updated Icon_)  
+
+\~ Jerusalema - Master KG ft. Nomcebo Zikode  
+(_Updated Icon_)  
+
+\~ Level Up - Ciara  
+(_Updated Icon_)  
+
+\~ Levitating - Dua Lipa  
+(_Updated Icon_)  
+
+\~ Mary Had a Little Lamb - Tom Zehnder  
+(_Updated Icon_)  
+
+\~ Money, Money, Money - ABBA  
+(_Updated Icon_)  
+
+\~ Mugsy Baloney - Charleston  
+(_Updated Icon_)  
+
+\~ Nails, Hair, Hips, Heels - Todrick Hall  
+(_Updated Icon_)  
+
+\~ Nails, Hair, Hips, Heels (Official Choreo) - Todrick Hall  
+(_Updated Icon_)  
+
+\~ Oishii Oishii - Wanko Ni Mero Mero  
+(_Updated Icon_)  
+
+\~ POP/STARS - K/DA, Madison Beer & (G)I-dle ft. Jaira Burns  
+(_Updated Icon_)  
+
+\~ Poster Girl - Zara Larsson  
+(_Updated Icon_)  
+
+\~ Rock Your Body - Justin Timberlake  
+(_Updated Icon_)  
+
+\~ Run the World (Girls) - Beyoncé  
+(_Updated Icon_)  
+
+\~ Run the World (Girls) (Extreme Version) - Beyoncé  
+(_Updated Icon_)  
+
+\~ Save Your Tears (Remix) - The Weeknd & Ariana Grande  
+(_Updated Icon_)  
+
+\~ Smalltown Boy - Bronski Beat  
+(_Updated Icon_)  
+
+\~ The Winner Takes It All - ABBA  
+(_Updated Icon_)  
+
+\~ Think About Things - Daði Freyr  
+(_Updated Icon_)  
+
+\~ This Is How We Do - Katy Perry  
+(_Updated Icon_)  
+
+\~ This Is How We Do (Aerobics Version) - Katy Perry  
+(_Updated Icon_)  
+
+\~ Voulez-Vous - ABBA  
+(_Updated Icon_)  
+
+\~ We No Speak Americano - Yolanda Be Cool ft. DCUP  
+(_Updated Icon_)  
+
+\~ We No Speak Americano (Fanmade Version) - Yolanda Be Cool ft. DCUP  
+(_Updated Icon_)  
+
+\~ Without Me - Eminem  
+(_Updated Icon_)  
+
+\~ Without Me (Extreme Version) - Eminem  
+(_Updated Icon_)  
+
+\~ You Can Dance - Chilly Gonzales  
+(_Updated Icon_)  
+
+\~ You Make Me Feel... - Cobra Starship ft. Sabi  
+(_Updated Icon_)  
+
+\~ You Make Me Feel (Mighty Real) - Sylvester  
+(_Updated Icon_)  
+
+\~ Mr. Blue Sky - Electric Light Orchestra (The Sunlight Shakers)  
+(_Updated Icon_)  
+
+\~ Last Friday Night - Katy Perry  
+(_Updated Icon_)  
+
+\~ Judas - Lady Gaga  
+(_Updated Icon_)  
+
+\~ Happier Than Ever - Billie Eilish  
+(_Updated Icon_)  
+
+\~ Build a B**** - Bella Poarch  
+(_Updated Icon_)  
+
+\~ Believer - Imagine Dragons  
+(_Updated Icon_)  
+
+\~ Baianá - Bakermat  
+(_Updated Icon_)  
+
+\~ We Go Well Together - Goldheart  
+(_Updated Icon_)  
+
+
+### Added Songs
+
+\+ Levitating (Extreme Version) - Dua Lipa  
+(_Version: Just Dance 2022_)  
+
+### Removed Songs
+
+\- This Is How We Do (Fanmade) - Katy Perry  
+(_Removed `Just Dance Unlimited Version` since its only playable in `Just Dance 2016 Version`_)  
+
+
 ---
 
 ## 17-08-2022
@@ -564,8 +694,8 @@
 \+ I Love It - Icona Pop ft. Charli XCX  
 (_Version: Just Dance Unlimited_)  
 
-\+ Bad Romance - Lady Gaga  
-(_Version: Official Choreo_)  
+\+ Bad Romance (Official Choreo) - Lady Gaga  
+(_Version: Just Dance Unlimited_)  
 
-\+ Level Up - Ciara  
-(_Version: VIP Version_)  
+\+ Level Up (VIP Version) - Ciara  
+(_Version: Just Dance Unlimited_)  
